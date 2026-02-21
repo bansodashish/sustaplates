@@ -6,11 +6,7 @@ B2B, B2C ESG & tax compliance platform with a marketplace as a support feature
 "Is this MVP designed primarily as a surplus food marketplace, or as a B2B, B2C ESG compliance platform?"
 
 "How does this MVP support subscription-based B2B SaaS revenue, not just commission from sales?"Comission from sales by reference links or stripe.
-
-1. Stripe is not possible -->> Twe will redirect to there payment site Tesco ya Morrsion super store can take the full payment
-                       -->> Double Donation 
-                       -->> Stip
- 2. B2B ESG & tax compliance platform must show on the Dasshboard.       
+      
 
 
 🟠 PART 2 — B2B ESG DASHBOARD (YOUR MAIN DIFFERENTIATOR)
@@ -30,17 +26,6 @@ Missing / Unclear Features
 "Will businesses be able to export ESG/impact summaries as PDFs for reports or audits?"
 
 "Is impact tracking just internal stats, or formatted as formal ESG documentation?"
-
-> What premium features justify subscriptions?-->> what parameter we should used for subscribption.
- > how we will differentiate between free subscription and paid one:
-    Free: Basic marketplace, manual donation entry
-    Pro: ESG dashboard + automated tracking + PDF reports Enterprise: API access + white-label + custom analytics.
-    Usage Limits:
-
-    Free: 1 location, 10 donations/month
-Pro: 5 locations, unlimited donations
-Enterprise: Unlimited locations, unlimited everything
-Reporting Depth:
 
 Free: Basic sales summary
 Pro: Monthly ESG reports with CO<sub>2</sub> calculations
